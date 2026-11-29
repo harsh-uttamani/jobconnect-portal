@@ -1,0 +1,14 @@
+# Disable directory browsing
+Options -Indexes
+
+# Redirect root access to the public directory
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/index.html [L]
+</IfModule>
+
+# Restrict direct web access to sensitive config and database files
+<FilesMatch "(schema\.sql|composer\.lock|composer\.json|\.env|\.env\.example)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

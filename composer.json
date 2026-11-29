@@ -1,0 +1,16 @@
+{
+    "name": "jobconnect/portal",
+    "description": "JobConnect - Online Job & Internship Portal featuring Polyglot Persistence (PHP, MongoDB, MySQL)",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Harsh Uttamani",
+            "email": "uttamani.harsh19@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "mongodb/mongodb": "^1.21"
+    }
+}
